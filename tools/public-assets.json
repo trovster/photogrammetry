@@ -1,0 +1,8 @@
+{
+  "description": "Every file that may appear in public/ (and so in dist/). Review before adding: no original photos, raw meshes, point clouds or processing projects. Models (.glb, .spz) and posters are added here per scene.",
+  "files": [
+    "public/.nojekyll",
+    "public/CNAME",
+    "public/robots.txt"
+  ]
+}
