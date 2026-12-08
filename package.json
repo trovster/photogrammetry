@@ -1,0 +1,35 @@
+{
+  "name": "photogrammetry",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Scenes captured from my drone, rendered in interactive 3D.",
+  "type": "module",
+  "author": {
+    "name": "Trevor Morris",
+    "url": "https://www.trovster.com"
+  },
+  "license": "UNLICENSED",
+  "homepage": "https://photogrammetry.trovster.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trovster/photogrammetry.git"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run audit && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit",
+    "test": "node --test \"tests/**/*.test.ts\"",
+    "audit": "node tools/audit-public.mjs"
+  },
+  "devDependencies": {
+    "typescript": "7.0.2",
+    "vite": "8.3.5"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  }
+}

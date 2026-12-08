@@ -1,0 +1,23 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+*.tsbuildinfo
+.env*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+
+# Local AI tooling
+/.agents/
+/.claude/
+/.codex/
+/.aws/
+
+# Private captures and processing output: drone photos, project files, point clouds, raw meshes.
+# Only optimised, published models belong in Git (public/models/).
+artifacts/
+data/
+shots/
